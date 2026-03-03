@@ -45,7 +45,7 @@ const Contact = () => {
                                 </div>
                                 <div>
                                     <h4 style={{ fontSize: '1rem', color: 'var(--text-secondary)', marginBottom: '0.25rem' }}>Email</h4>
-                                    <a href="mailto:hello@example.com" style={{ fontSize: '1.1rem', fontWeight: 500 }} className="nav-link">hello@example.com</a>
+                                    <a href="mailto:ddeependra2004@gmail.com" style={{ fontSize: '1.1rem', fontWeight: 500 }} className="nav-link">ddeependra2004@gmail.com</a>
                                 </div>
                             </div>
 
@@ -55,7 +55,7 @@ const Contact = () => {
                                 </div>
                                 <div>
                                     <h4 style={{ fontSize: '1rem', color: 'var(--text-secondary)', marginBottom: '0.25rem' }}>Location</h4>
-                                    <p style={{ fontSize: '1.1rem', fontWeight: 500 }}>San Francisco, CA</p>
+                                    <p style={{ fontSize: '1.1rem', fontWeight: 500 }}>New Delhi, India</p>
                                 </div>
                             </div>
                         </div>

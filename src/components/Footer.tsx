@@ -9,7 +9,7 @@ const Footer = () => {
                     Building digital experiences that combine stunning design with flawless engineering.
                 </p>
                 <div style={{ color: 'var(--text-muted)', fontSize: '0.9rem', marginTop: '1rem' }}>
-                    &copy; {new Date().getFullYear()} Your Name. All rights reserved.
+                    &copy; {new Date().getFullYear()} Deependra Verma. All rights reserved.
                 </div>
             </div>
         </footer>
