@@ -22,7 +22,7 @@ const About = () => {
                         About <span className="text-gradient">Me</span>
                     </h2>
                     <p style={{ color: 'var(--text-secondary)', textAlign: 'center', maxWidth: '700px', margin: '0 auto 4rem', fontSize: '1.1rem' }}>
-                        I am a passionate software engineer with a strong focus on creating high-performance, accessible, and beautifully designed digital products. From conceptualization to deployment, I enjoy every step of the development process.
+                        I am a passionate software engineer with a strong focus on creating high-performance, accessible, and beautifully designed digital products. From conceptualization to deployment, I enjoy every step of the development process.I have build many websites.
                     </p>
                 </motion.div>
 
