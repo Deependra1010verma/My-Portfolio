@@ -1,38 +1,18 @@
-import { useState, useEffect } from 'react';
-import Navbar from './components/Navbar';
-import Hero from './components/Hero';
-import About from './components/About';
-import Projects from './components/Projects';
-import Contact from './components/Contact';
-import Footer from './components/Footer';
+import { Home } from './components/Home'
+import { Layout } from './components/Layout'
+import { Resume } from './components/Resume'
+import { CaseStudy } from './components/Work'
+import { projects, projectPath } from './content/projects'
 
-function App() {
-  const [scrollY, setScrollY] = useState(0);
+export function App({ path }: { path: string }) {
+  const normalized = path.endsWith('/') ? path : `${path}/`
+  const project = projects.find(entry => projectPath(entry) === normalized)
 
-  useEffect(() => {
-    const handleScroll = () => setScrollY(window.scrollY);
-    window.addEventListener('scroll', handleScroll);
-    return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
+  if (normalized === '/') return <Layout><Home /></Layout>
+  if (normalized === '/resume/') return <Layout><Resume /></Layout>
+  if (project) return <Layout><CaseStudy project={project} /></Layout>
 
-  return (
-    <div className="app-container">
-      {/* Dynamic Background Elements */}
-      <div className="bg-gradient-sphere sphere-1"></div>
-      <div className="bg-gradient-sphere sphere-2"></div>
-
-      <Navbar scrollY={scrollY} />
-
-      <main>
-        <Hero />
-        <About />
-        <Projects />
-        <Contact />
-      </main>
-
-      <Footer />
-    </div>
-  );
+  return <Layout><main id="main" tabIndex={-1} className="shell detail-page">
+    <h1>Page not found</h1><a className="text-link" href="/">Return to the portfolio</a>
+  </main></Layout>
 }
-
-export default App;

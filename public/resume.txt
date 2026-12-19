@@ -1,0 +1,45 @@
+Deependra Verma
+Software Developer | Full-Stack Engineer
+ddeependra2004@gmail.com
+https://github.com/Deependra1010verma
+https://www.linkedin.com/in/deependra-verma-157435256/
+https://my-portfolio-delta-ashy-30.vercel.app
+
+SUMMARY
+Full-stack software engineer with project work in TypeScript, Python, and Java. Built an interview practice workspace with draft recovery, a local media pipeline with live job updates, and a chat application with persistent message history.
+
+EXPERIENCE
+Software Engineer | Capgemini | Present
+
+PROJECTS
+CareerOS | React, TypeScript, Express, MongoDB, Vite
+https://github.com/Deependra1010verma/dsa-tracker
+- Built a study and interview workspace for 938 curriculum entries with searchable problems, scheduled revision, interactive lessons, and timed interview checkpoints.
+- Implemented autosave, browser draft recovery, and versioned workspace backups with restore previews. Isolated the demo from persistent MongoDB study data.
+
+FaceFlux | Next.js, TypeScript, Python, FastAPI, FFmpeg
+https://github.com/Deependra1010verma/FaceFlux
+- Built a local media workflow with Next.js, FastAPI, computer vision, and FFmpeg. Streamed asynchronous job progress to the browser with Server-Sent Events.
+- Added Apple Silicon runtime support and developed a local photo workflow with SQLite job history and separate edited exports.
+
+Chatify | React, Express, Socket.IO, MongoDB, Zustand
+https://github.com/Deependra1010verma/chatify-app
+- Built direct messaging with persistent MongoDB history, Socket.IO message delivery and presence, and Cloudinary image uploads. Implemented optimistic sends with a rollback path.
+
+Book Partner | Java, Spring Boot, Spring Data JPA, MySQL, Thymeleaf
+https://github.com/Deependra1010verma/Book_partner_demo
+- Modeled publishing records with Spring Data JPA and MySQL, including a composite title-author key. Built validated Spring MVC forms and wrote service and exception-handling tests.
+
+TECHNICAL SKILLS
+Languages: TypeScript, JavaScript, Python, Java, SQL
+Frontend: React, Next.js, Vite, Thymeleaf
+Backend & APIs: Node.js, Express, FastAPI, Spring Boot, REST
+Data: MongoDB, MySQL, SQLite, Spring Data JPA
+Real-time systems: Socket.IO, Server-Sent Events
+Applied AI & media: ONNX Runtime, OpenCV, FFmpeg
+Tooling: Git, GitHub Actions, Vercel, pytest, JUnit
+CS fundamentals: Data structures, Algorithms, Relational modeling
+
+EDUCATION
+B.Tech, Computer Science and Engineering
+Galgotias College of Engineering and Technology | Oct 2022 - Jun 2026
